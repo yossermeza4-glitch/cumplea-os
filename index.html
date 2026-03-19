@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Feliz Cumpleaños💜</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1 class="banner">💜 Feliz Cumpleaños Mi vida💜</h1>
+
+<!-- Pastel -->
+  <p class="hint"> Sopla las velas y pide un deseo amor💜</p>
+<div class="pastel" id="pastel">
+    <div class="top"></div>
+    <div class="crema"></div>
+    <div class="cuerpo"></div>
+    
+
+    <div class="velas" id="velas">
+        <span class="numero">2</span>
+        <span class="numero">2</span>
+    </div>
+</div>
+
+<!-- Modal deseo -->
+<div id="modalDeseo" class="modal">
+    <div class="modal-content">
+        <h2>✨ Pide un deseo ✨</h2>
+        <input type="text" id="deseoInput" placeholder="Escribe tu deseo...">
+        <button onclick="enviarDeseo()">Enviar 💌</button>
+    </div>
+</div>
+
+<!-- Regalo -->
+<div class="regalo" onclick="abrirRegalo()">
+    🎁
+</div>
+
+<div id="mensajeRegalo" class="mensaje"></div>
+
+<!-- Música -->
+<audio id="musica" loop>
+    <source src="audio.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<canvas id="canvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+<div class="rosas"></div>
+</html>
